@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Validate a MapGit snapshot and print a structural diff against a base."""
 
 from __future__ import annotations
