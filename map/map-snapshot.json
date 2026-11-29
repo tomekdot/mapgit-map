@@ -1,6 +1,9 @@
 {
   "name": "MapGit Open Source Map",
   "uid": "MAPGIT-OS-001",
-  "blocks": [],
+  "blocks": [
+    {"name": "Road", "x": 0, "y": 0, "z": 0, "dir": 9, "flags": 0},
+    {"name": "Road", "x": 0, "y": 0, "z": 0, "dir": 0, "flags": 0}
+  ],
   "items": []
 }
