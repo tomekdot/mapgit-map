@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+
+# Binary maps are release artifacts, never the source of truth.
+*.Map.Gbx
+*.map.Gbx
